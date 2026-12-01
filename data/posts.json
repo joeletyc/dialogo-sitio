@@ -1,10 +1,35 @@
 {
- "updated": "2026-12-01T01:01:37.178Z",
+ "updated": "2026-12-01T03:26:21.991Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1739843071485567",
+   "created": "2026-12-01T02:11:29.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1739843071485567",
+   "type": "photo",
+   "title": "Publicación del 30 de noviembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-11-30-publicacion-del-30-de-noviembre-de-2026-485567",
+   "images": [
+    {
+     "file": "media/2026/11/1644242829015259_1739843071485567-0.jpg",
+     "thumb": "media/2026/11/1644242829015259_1739843071485567-0-sm.webp",
+     "w": 976,
+     "h": 1440
+    }
+   ],
+   "hash": "475e836a8bcc0f08",
+   "media_key": "68ffa26ed170",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1739777731492101",
    "created": "2026-12-01T00:43:28.000Z",
@@ -28,7 +53,7 @@
    "hash": "2d1f18b24a7c0a8a",
    "media_key": "dc2c65b5511a",
    "stats": null,
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "1644242829015259_1739775278159013",
