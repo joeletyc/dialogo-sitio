@@ -1,10 +1,266 @@
 {
- "updated": "2026-12-02T19:20:16.578Z",
+ "updated": "2026-12-02T21:35:00.536Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1742096817926859",
+   "created": "2026-12-02T21:25:18.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1742096817926859",
+   "type": "album",
+   "title": "Publicación del 2 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-02-publicacion-del-2-de-diciembre-de-2026-926859",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1742096817926859-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742096817926859-0-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742096817926859-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742096817926859-1-sm.webp",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742096817926859-2.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742096817926859-2-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742096817926859-3.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742096817926859-3-sm.webp",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742096817926859-4.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742096817926859-4-sm.webp",
+     "w": 1200,
+     "h": 676
+    }
+   ],
+   "hash": "187cabb93a753b56",
+   "media_key": "e4eaf8dc6ed7",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1742082631261611",
+   "created": "2026-12-02T21:04:45.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1742082631261611",
+   "type": "album",
+   "title": "Publicación del 2 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-02-publicacion-del-2-de-diciembre-de-2026-261611",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1742082631261611-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082631261611-0-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742082631261611-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082631261611-1-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742082631261611-2.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082631261611-2-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742082631261611-3.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082631261611-3-sm.webp",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742082631261611-4.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082631261611-4-sm.webp",
+     "w": 1200,
+     "h": 801
+    }
+   ],
+   "hash": "174dcda25f7d20c8",
+   "media_key": "08ffcf043dc9",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1742082184594989",
+   "created": "2026-12-02T21:04:17.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1742082184594989",
+   "type": "album",
+   "title": "Publicación del 2 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-02-publicacion-del-2-de-diciembre-de-2026-594989",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1742082184594989-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082184594989-0-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742082184594989-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082184594989-1-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742082184594989-2.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082184594989-2-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742082184594989-3.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082184594989-3-sm.webp",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742082184594989-4.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742082184594989-4-sm.webp",
+     "w": 1200,
+     "h": 801
+    }
+   ],
+   "hash": "174dcda25f7d20c8",
+   "media_key": "08ffcf043dc9",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1742079911261883",
+   "created": "2026-12-02T21:00:57.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1742079911261883",
+   "type": "video",
+   "title": "Publicación del 2 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": "https://www.facebook.com/reel/1145412975059055/",
+   "link": null,
+   "slug": "2026-12-02-publicacion-del-2-de-diciembre-de-2026-261883",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1742079911261883-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742079911261883-0-sm.webp",
+     "w": 405,
+     "h": 720
+    }
+   ],
+   "hash": "2d1f18b24a7c0a8a",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1742079424595265",
+   "created": "2026-12-02T21:00:08.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1742079424595265",
+   "type": "link",
+   "title": "This content isn't available right now",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": {
+    "title": "This content isn't available right now",
+    "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+    "domain": ""
+   },
+   "slug": "2026-12-02-this-content-isn-t-available-right-now-595265",
+   "images": [],
+   "hash": "9f93e1715a8b61fe",
+   "media_key": "7cbf08df2abb",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1742049437931597",
+   "created": "2026-12-02T20:18:26.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1742049437931597",
+   "type": "album",
+   "title": "Publicación del 2 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-02-publicacion-del-2-de-diciembre-de-2026-931597",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1742049437931597-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742049437931597-0-sm.webp",
+     "w": 1199,
+     "h": 1312
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742049437931597-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742049437931597-1-sm.webp",
+     "w": 1080,
+     "h": 1182
+    }
+   ],
+   "hash": "6e6896c0649d0299",
+   "media_key": "caec15fa7a2b",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1742048361265038",
+   "created": "2026-12-02T20:17:07.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1742048361265038",
+   "type": "album",
+   "title": "Mayor protección para usuarios de seguros de gastos médicos mayores: Cruz Lucatero",
+   "kicker": "",
+   "body": "Ciudad de México, a 2 de diciembre de 2026.- Con el propósito de proteger los derechos y el patrimonio de las familias mexicanas, la Cámara de Diputados aprobó por unanimidad, con 386 votos a favor, una reforma en materia de seguros de gastos médicos mayores, informó el diputado federal José Luis Cruz Lucatero.\n\nEl legislador destacó que esta reforma busca brindar mayor certeza y protección a las personas aseguradas, especialmente a los adultos mayores, mediante condiciones más transparentes en los contratos, claridad en las coberturas y mejores condiciones frente a las aseguradoras y hospitales privados.\n\nCruz Lucatero señaló la importancia de fortalecer el marco jurídico en esta materia, considerando que los gastos derivados de una enfermedad o emergencia médica pueden representar un impacto significativo en la economía y el patrimonio de las familias.\n\nPor otra parte, el diputado federal por el Distrito 02, con cabecera en Apatzingán, informó que también se aprobó por unanimidad, con 424 votos a favor, una reforma a la Ley General de Educación para establecer la enseñanza obligatoria de la educación ambiental en primaria, secundaria y educación media superior, promoviendo el cuidado del medio ambiente y la protección de los recursos naturales.\n\nAsimismo, el Pleno aprobó la expedición de la Ley de la Universidad de Defensa Nacional, con el objetivo de modernizar el marco normativo de la educación militar y fortalecer la organización y el funcionamiento de sus instituciones educativas.\n\nFinalmente, Cruz Lucatero destacó que estos acuerdos legislativos buscan fortalecer la protección de los derechos de la ciudadanía, impulsar la formación de las nuevas generaciones y contribuir al desarrollo institucional del país.",
+   "message": "Mayor protección para usuarios de seguros de gastos médicos mayores: Cruz Lucatero\n\nCiudad de México, a 2 de diciembre de 2026.- Con el propósito de proteger los derechos y el patrimonio de las familias mexicanas, la Cámara de Diputados aprobó por unanimidad, con 386 votos a favor, una reforma en materia de seguros de gastos médicos mayores, informó el diputado federal José Luis Cruz Lucatero.\n\nEl legislador destacó que esta reforma busca brindar mayor certeza y protección a las personas aseguradas, especialmente a los adultos mayores, mediante condiciones más transparentes en los contratos, claridad en las coberturas y mejores condiciones frente a las aseguradoras y hospitales privados.\n\nCruz Lucatero señaló la importancia de fortalecer el marco jurídico en esta materia, considerando que los gastos derivados de una enfermedad o emergencia médica pueden representar un impacto significativo en la economía y el patrimonio de las familias.\n\nPor otra parte, el diputado federal por el Distrito 02, con cabecera en Apatzingán, informó que también se aprobó por unanimidad, con 424 votos a favor, una reforma a la Ley General de Educación para establecer la enseñanza obligatoria de la educación ambiental en primaria, secundaria y educación media superior, promoviendo el cuidado del medio ambiente y la protección de los recursos naturales.\n\nAsimismo, el Pleno aprobó la expedición de la Ley de la Universidad de Defensa Nacional, con el objetivo de modernizar el marco normativo de la educación militar y fortalecer la organización y el funcionamiento de sus instituciones educativas.\n\nFinalmente, Cruz Lucatero destacó que estos acuerdos legislativos buscan fortalecer la protección de los derechos de la ciudadanía, impulsar la formación de las nuevas generaciones y contribuir al desarrollo institucional del país.",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-02-mayor-proteccion-para-usuarios-de-seguros-de-gastos-medicos-265038",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1742048361265038-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742048361265038-0-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1742048361265038-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1742048361265038-1-sm.webp",
+     "w": 1200,
+     "h": 801
+    }
+   ],
+   "hash": "6e867848a169ae16",
+   "media_key": "ad98a78fb4ae",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1741632317973309",
    "created": "2026-12-02T12:59:09.000Z",
@@ -78,7 +334,7 @@
    "hash": "4ef065089fd7650f",
    "media_key": "dc2c65b5511a",
    "stats": null,
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "1644242829015259_1740924601377414",
