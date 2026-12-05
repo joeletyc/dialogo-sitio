@@ -1,10 +1,160 @@
 {
- "updated": "2026-12-04T22:44:20.208Z",
+ "updated": "2026-12-05T00:54:09.202Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1744677587668782",
+   "created": "2026-12-05T00:49:21.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1744677587668782",
+   "type": "video",
+   "title": "Publicación del 4 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": "https://www.facebook.com/reel/1032377435816503/",
+   "link": null,
+   "slug": "2026-12-04-publicacion-del-4-de-diciembre-de-2026-668782",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1744677587668782-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1744677587668782-0-sm.webp",
+     "w": 405,
+     "h": 720
+    }
+   ],
+   "hash": "2d1f18b24a7c0a8a",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1744666557669885",
+   "created": "2026-12-05T00:35:22.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1744666557669885",
+   "type": "video",
+   "title": "Publicación del 4 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": "https://www.facebook.com/reel/2303372003572932/",
+   "link": null,
+   "slug": "2026-12-04-publicacion-del-4-de-diciembre-de-2026-669885",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1744666557669885-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1744666557669885-0-sm.webp",
+     "w": 405,
+     "h": 720
+    }
+   ],
+   "hash": "2d1f18b24a7c0a8a",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1744666231003251",
+   "created": "2026-12-05T00:35:08.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1744666231003251",
+   "type": "video",
+   "title": "Publicación del 4 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": "https://www.facebook.com/reel/2047461782635127/",
+   "link": null,
+   "slug": "2026-12-04-publicacion-del-4-de-diciembre-de-2026-003251",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1744666231003251-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1744666231003251-0-sm.webp",
+     "w": 405,
+     "h": 720
+    }
+   ],
+   "hash": "2d1f18b24a7c0a8a",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1744666097669931",
+   "created": "2026-12-05T00:34:58.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1744666097669931",
+   "type": "video",
+   "title": "Publicación del 4 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": "https://www.facebook.com/reel/2474702633273603/",
+   "link": null,
+   "slug": "2026-12-04-publicacion-del-4-de-diciembre-de-2026-669931",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1744666097669931-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1744666097669931-0-sm.webp",
+     "w": 405,
+     "h": 720
+    }
+   ],
+   "hash": "2d1f18b24a7c0a8a",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1744665927669948",
+   "created": "2026-12-05T00:34:43.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1744665927669948",
+   "type": "video",
+   "title": "Publicación del 4 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": "https://www.facebook.com/reel/1918999219266641/",
+   "link": null,
+   "slug": "2026-12-04-publicacion-del-4-de-diciembre-de-2026-669948",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1744665927669948-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1744665927669948-0-sm.webp",
+     "w": 720,
+     "h": 405
+    }
+   ],
+   "hash": "2d1f18b24a7c0a8a",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1744661747670366",
+   "created": "2026-12-05T00:29:01.000Z",
+   "permalink": "https://www.facebook.com/reel/2047461782635127/",
+   "type": "video",
+   "title": "EL DIF PARÁCUARO PROMUEVE EL AUTOEMPLEO ENTRE PARACUARENSES",
+   "kicker": "",
+   "body": "",
+   "message": "EL DIF PARÁCUARO PROMUEVE EL AUTOEMPLEO ENTRE PARACUARENSES",
+   "video_url": "https://www.facebook.com/reel/2047461782635127/",
+   "link": null,
+   "slug": "2026-12-04-el-dif-paracuaro-promueve-el-autoempleo-entre-paracuarenses-670366",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1744661747670366-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1744661747670366-0-sm.webp",
+     "w": 405,
+     "h": 720
+    }
+   ],
+   "hash": "fdc36f4b5ec51ce9",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1744568271013047",
    "created": "2026-12-04T22:11:34.000Z",
