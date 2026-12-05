@@ -1,10 +1,204 @@
 {
- "updated": "2026-12-05T20:38:45.615Z",
+ "updated": "2026-12-05T21:36:29.211Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1745770977559443",
+   "created": "2026-12-05T21:17:42.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1745770977559443",
+   "type": "album",
+   "title": "Publicación del 5 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-05-publicacion-del-5-de-diciembre-de-2026-559443",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-0-sm.webp",
+     "w": 1200,
+     "h": 857
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-1-sm.webp",
+     "w": 1200,
+     "h": 857
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-2.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-2-sm.webp",
+     "w": 1200,
+     "h": 858
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-3.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-3-sm.webp",
+     "w": 1200,
+     "h": 858
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-4.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-4-sm.webp",
+     "w": 1200,
+     "h": 828
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-5.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-5-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-6.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-6-sm.webp",
+     "w": 1200,
+     "h": 857
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-7.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-7-sm.webp",
+     "w": 1200,
+     "h": 857
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-8.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-8-sm.webp",
+     "w": 1200,
+     "h": 857
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-9.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-9-sm.webp",
+     "w": 1200,
+     "h": 857
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-10.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-10-sm.webp",
+     "w": 1200,
+     "h": 858
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745770977559443-11.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745770977559443-11-sm.webp",
+     "w": 1200,
+     "h": 801
+    }
+   ],
+   "hash": "d108885511148cfa",
+   "media_key": "6407186abb4a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1745770400892834",
+   "created": "2026-12-05T21:16:48.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1745770400892834",
+   "type": "link",
+   "title": "This content isn't available right now",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": {
+    "title": "This content isn't available right now",
+    "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+    "domain": ""
+   },
+   "slug": "2026-12-05-this-content-isn-t-available-right-now-892834",
+   "images": [],
+   "hash": "9f93e1715a8b61fe",
+   "media_key": "7cbf08df2abb",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1745769770892897",
+   "created": "2026-12-05T21:15:53.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1745769770892897",
+   "type": "link",
+   "title": "This content isn't available right now",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": {
+    "title": "This content isn't available right now",
+    "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+    "domain": ""
+   },
+   "slug": "2026-12-05-this-content-isn-t-available-right-now-892897",
+   "images": [],
+   "hash": "9f93e1715a8b61fe",
+   "media_key": "7cbf08df2abb",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1745769270892947",
+   "created": "2026-12-05T21:15:04.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1745769270892947",
+   "type": "link",
+   "title": "This content isn't available right now",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": {
+    "title": "This content isn't available right now",
+    "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+    "domain": ""
+   },
+   "slug": "2026-12-05-this-content-isn-t-available-right-now-892947",
+   "images": [],
+   "hash": "9f93e1715a8b61fe",
+   "media_key": "7cbf08df2abb",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1745759837560557",
+   "created": "2026-12-05T21:01:42.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1745759837560557",
+   "type": "album",
+   "title": "Fanny Arreola entrega 34 actas de doble nacionalidad a través del programa Soy México",
+   "kicker": "",
+   "body": "- La presidenta municipal reafirma su compromiso con las familias migrantes y promueve la difusión de este programa que cada año facilita el acceso a la nacionalidad mexicana para hijas e hijos de mexicanos nacidos en Estados Unidos.\n\nApatzingán, Michoacán, 5 de diciembre de 2026.- Un total de 34 actas de nacimiento de doble nacionalidad fueron entregadas por la presidenta municipal, Fanny Arreola Pichardo, a través del programa Soy México, una iniciativa que facilita el reconocimiento de la nacionalidad mexicana a personas nacidas en Estados Unidos que son hijas o hijos de madres o padres mexicanos.\n\nDurante la entrega, la alcaldesa destacó la importancia de acercar este tipo de beneficios a las familias, al señalar que contar con documentos mexicanos representa mayores oportunidades para niñas, niños y jóvenes, además de garantizar el reconocimiento de su identidad y sus derechos como mexicanos.\n\n“Queremos que más familias conozcan este programa y sepan que cuentan con nuestro apoyo para realizar sus trámites. Detrás de cada acta hay una historia familiar y el derecho de nuestras niñas, niños y jóvenes a tener también su identidad mexicana. Vamos a seguir trabajando para que este beneficio llegue a quienes lo necesitan”, expresó.\n\nEl programa Soy México permite obtener el acta de nacimiento mexicana y la Clave Única de Registro de Población (CURP) mediante un procedimiento de validación electrónica de los documentos estadounidenses, evitando el requisito de apostilla y facilitando el proceso de inscripción ante el Registro Civil.\n\nCon estos documentos, las personas beneficiarias pueden acceder a servicios de salud, inscribirse en instituciones educativas, tramitar su pasaporte mexicano y ejercer plenamente sus derechos en México, sin perder su nacionalidad estadounidense.\n\nAsimismo, la presidenta municipal destacó que este esfuerzo es posible gracias a la coordinación entre los gobiernos Federal, Estatal y Municipal, permitiendo que cada año más familias accedan a los beneficios de este programa.\n\nArreola Pichardo informó que Soy México opera de manera anual durante los meses de agosto a octubre, por lo que invitó a las familias interesadas a mantenerse atentas a las convocatorias y acercarse a la Oficina de Enlace Migrante para recibir orientación sobre los requisitos y el procedimiento correspondiente.\n\nLa entrega de estas 34 actas representa un paso importante para las familias beneficiadas, que ahora cuentan con documentos que reconocen legalmente su nacionalidad mexicana y les brindan mayores oportunidades de acceso a servicios y programas en el país.\n\nFinalmente, Fanny Arreola señaló que su administración continuará difundiendo este programa y brindando acompañamiento a las familias interesadas, para que durante los próximos periodos de atención ninguna persona que requiera este trámite se quede sin orientación o apoyo.",
+   "message": "Fanny Arreola entrega 34 actas de doble nacionalidad a través del programa Soy México\n\n- La presidenta municipal reafirma su compromiso con las familias migrantes y promueve la difusión de este programa que cada año facilita el acceso a la nacionalidad mexicana para hijas e hijos de mexicanos nacidos en Estados Unidos.\n\nApatzingán, Michoacán, 5 de diciembre de 2026.- Un total de 34 actas de nacimiento de doble nacionalidad fueron entregadas por la presidenta municipal, Fanny Arreola Pichardo, a través del programa Soy México, una iniciativa que facilita el reconocimiento de la nacionalidad mexicana a personas nacidas en Estados Unidos que son hijas o hijos de madres o padres mexicanos.\n\nDurante la entrega, la alcaldesa destacó la importancia de acercar este tipo de beneficios a las familias, al señalar que contar con documentos mexicanos representa mayores oportunidades para niñas, niños y jóvenes, además de garantizar el reconocimiento de su identidad y sus derechos como mexicanos.\n\n“Queremos que más familias conozcan este programa y sepan que cuentan con nuestro apoyo para realizar sus trámites. Detrás de cada acta hay una historia familiar y el derecho de nuestras niñas, niños y jóvenes a tener también su identidad mexicana. Vamos a seguir trabajando para que este beneficio llegue a quienes lo necesitan”, expresó.\n\nEl programa Soy México permite obtener el acta de nacimiento mexicana y la Clave Única de Registro de Población (CURP) mediante un procedimiento de validación electrónica de los documentos estadounidenses, evitando el requisito de apostilla y facilitando el proceso de inscripción ante el Registro Civil.\n\nCon estos documentos, las personas beneficiarias pueden acceder a servicios de salud, inscribirse en instituciones educativas, tramitar su pasaporte mexicano y ejercer plenamente sus derechos en México, sin perder su nacionalidad estadounidense.\n\nAsimismo, la presidenta municipal destacó que este esfuerzo es posible gracias a la coordinación entre los gobiernos Federal, Estatal y Municipal, permitiendo que cada año más familias accedan a los beneficios de este programa.\n\nArreola Pichardo informó que Soy México opera de manera anual durante los meses de agosto a octubre, por lo que invitó a las familias interesadas a mantenerse atentas a las convocatorias y acercarse a la Oficina de Enlace Migrante para recibir orientación sobre los requisitos y el procedimiento correspondiente.\n\nLa entrega de estas 34 actas representa un paso importante para las familias beneficiadas, que ahora cuentan con documentos que reconocen legalmente su nacionalidad mexicana y les brindan mayores oportunidades de acceso a servicios y programas en el país.\n\nFinalmente, Fanny Arreola señaló que su administración continuará difundiendo este programa y brindando acompañamiento a las familias interesadas, para que durante los próximos periodos de atención ninguna persona que requiera este trámite se quede sin orientación o apoyo.",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-05-fanny-arreola-entrega-34-actas-de-doble-nacionalidad-a-560557",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1745759837560557-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745759837560557-0-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745759837560557-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745759837560557-1-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1745759837560557-2.jpg",
+     "thumb": "media/2026/12/1644242829015259_1745759837560557-2-sm.webp",
+     "w": 1200,
+     "h": 801
+    }
+   ],
+   "hash": "49e44b9bff815769",
+   "media_key": "c33e20f84dea",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1745728364230371",
    "created": "2026-12-05T20:19:17.000Z",
