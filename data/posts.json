@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:21:09.146Z",
+ "updated": "2026-12-08T01:50:08.400Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
@@ -112,56 +112,6 @@
    "media_key": "24053899c92d",
    "stats": null,
    "missing": 0
-  },
-  {
-   "id": "1644242829015259_1747286790741195",
-   "created": "2026-12-07T02:23:39.000Z",
-   "permalink": "https://www.facebook.com/1714360934033781/posts/1747286790741195",
-   "type": "video",
-   "title": "Publicación del 6 de diciembre de 2026",
-   "kicker": "",
-   "body": "",
-   "message": "",
-   "video_url": "https://www.facebook.com/reel/1168374542244647/",
-   "link": null,
-   "slug": "2026-12-06-publicacion-del-6-de-diciembre-de-2026-741195",
-   "images": [
-    {
-     "file": "media/2026/12/1644242829015259_1747286790741195-0.jpg",
-     "thumb": "media/2026/12/1644242829015259_1747286790741195-0-sm.webp",
-     "w": 405,
-     "h": 720
-    }
-   ],
-   "hash": "2d1f18b24a7c0a8a",
-   "media_key": "dc2c65b5511a",
-   "stats": null,
-   "missing": 2
-  },
-  {
-   "id": "1644242829015259_1747286624074545",
-   "created": "2026-12-07T02:23:27.000Z",
-   "permalink": "https://www.facebook.com/1714360934033781/posts/1747286624074545",
-   "type": "video",
-   "title": "Publicación del 6 de diciembre de 2026",
-   "kicker": "",
-   "body": "",
-   "message": "",
-   "video_url": "https://www.facebook.com/reel/1168374542244647/",
-   "link": null,
-   "slug": "2026-12-06-publicacion-del-6-de-diciembre-de-2026-074545",
-   "images": [
-    {
-     "file": "media/2026/12/1644242829015259_1747286624074545-0.jpg",
-     "thumb": "media/2026/12/1644242829015259_1747286624074545-0-sm.webp",
-     "w": 405,
-     "h": 720
-    }
-   ],
-   "hash": "2d1f18b24a7c0a8a",
-   "media_key": "dc2c65b5511a",
-   "stats": null,
-   "missing": 2
   },
   {
    "id": "1644242829015259_1747285820741292",
