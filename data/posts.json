@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-10T03:12:38.809Z",
+ "updated": "2026-12-10T20:48:05.995Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1752085346928006",
+   "created": "2026-12-10T20:22:49.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1752085346928006",
+   "type": "link",
+   "title": "This content isn't available right now",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": {
+    "title": "This content isn't available right now",
+    "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+    "domain": ""
+   },
+   "slug": "2026-12-10-this-content-isn-t-available-right-now-928006",
+   "images": [],
+   "hash": "9f93e1715a8b61fe",
+   "media_key": "7cbf08df2abb",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1751095787026962",
    "created": "2026-12-10T01:55:29.000Z",
