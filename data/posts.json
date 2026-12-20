@@ -1,10 +1,41 @@
 {
- "updated": "2026-12-20T12:58:00.409Z",
+ "updated": "2026-12-20T17:36:18.617Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1764282225708318",
+   "created": "2026-12-20T13:18:31.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1764282225708318",
+   "type": "album",
+   "title": "ASÍ SE VEÍA EL APATZINGAN DE AYER",
+   "kicker": "",
+   "body": "",
+   "message": "ASÍ SE VEÍA EL APATZINGAN DE AYER",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-20-asi-se-veia-el-apatzingan-de-ayer-708318",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1764282225708318-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1764282225708318-0-sm.webp",
+     "w": 977,
+     "h": 1221
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1764282225708318-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1764282225708318-1-sm.webp",
+     "w": 1066,
+     "h": 1421
+    }
+   ],
+   "hash": "53bacd22e07c6ab8",
+   "media_key": "911c8fb43b64",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1763801295756411",
    "created": "2026-12-20T03:18:34.000Z",
