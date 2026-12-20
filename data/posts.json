@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:46:18.708Z",
+ "updated": "2026-12-20T12:58:00.409Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
@@ -147,31 +147,6 @@
    "missing": 0
   },
   {
-   "id": "1644242829015259_1763496499120224",
-   "created": "2026-12-19T19:43:22.000Z",
-   "permalink": "https://www.facebook.com/1714360934033781/posts/1763496499120224",
-   "type": "video",
-   "title": "Publicación del 19 de diciembre de 2026",
-   "kicker": "",
-   "body": "",
-   "message": "",
-   "video_url": "https://www.facebook.com/reel/2433393217469349/",
-   "link": null,
-   "slug": "2026-12-19-publicacion-del-19-de-diciembre-de-2026-120224",
-   "images": [
-    {
-     "file": "media/2026/12/1644242829015259_1763496499120224-0.jpg",
-     "thumb": "media/2026/12/1644242829015259_1763496499120224-0-sm.webp",
-     "w": 405,
-     "h": 720
-    }
-   ],
-   "hash": "2d1f18b24a7c0a8a",
-   "media_key": "dc2c65b5511a",
-   "stats": null,
-   "missing": 2
-  },
-  {
    "id": "1644242829015259_1763495519120322",
    "created": "2026-12-19T19:42:42.000Z",
    "permalink": "https://www.facebook.com/1714360934033781/posts/1763495519120322",
@@ -219,31 +194,6 @@
    "media_key": "01b622d8aba5",
    "stats": null,
    "missing": 0
-  },
-  {
-   "id": "1644242829015259_1763440059125868",
-   "created": "2026-12-19T18:43:02.000Z",
-   "permalink": "https://www.facebook.com/reel/1211269864917218/",
-   "type": "video",
-   "title": "EL SR JESUS ESPINOZA EXPERTO HERBOLARIA DESEA A CLIENTES Y AMIGOS FELIZ NAVIDAD Y AÑO NUEVO",
-   "kicker": "",
-   "body": "",
-   "message": "EL SR JESUS ESPINOZA EXPERTO HERBOLARIA DESEA A CLIENTES Y AMIGOS FELIZ NAVIDAD Y AÑO NUEVO",
-   "video_url": "https://www.facebook.com/reel/1211269864917218/",
-   "link": null,
-   "slug": "2026-12-19-el-sr-jesus-espinoza-experto-herbolaria-desea-a-clientes-125868",
-   "images": [
-    {
-     "file": "media/2026/12/1644242829015259_1763440059125868-0.jpg",
-     "thumb": "media/2026/12/1644242829015259_1763440059125868-0-sm.webp",
-     "w": 405,
-     "h": 720
-    }
-   ],
-   "hash": "8f1761ac20a7d634",
-   "media_key": "dc2c65b5511a",
-   "stats": null,
-   "missing": 2
   },
   {
    "id": "1644242829015259_1763437255792815",
@@ -654,28 +604,6 @@
    "media_key": "7cbf08df2abb",
    "stats": null,
    "missing": 0
-  },
-  {
-   "id": "1644242829015259_1762876449182229",
-   "created": "2026-12-19T07:42:24.000Z",
-   "permalink": "https://www.facebook.com/1714360934033781/posts/1762876449182229",
-   "type": "link",
-   "title": "This content isn't available right now",
-   "kicker": "",
-   "body": "",
-   "message": "",
-   "video_url": null,
-   "link": {
-    "title": "This content isn't available right now",
-    "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
-    "domain": ""
-   },
-   "slug": "2026-12-19-this-content-isn-t-available-right-now-182229",
-   "images": [],
-   "hash": "9f93e1715a8b61fe",
-   "media_key": "7cbf08df2abb",
-   "stats": null,
-   "missing": 2
   },
   {
    "id": "1644242829015259_1762876102515597",
