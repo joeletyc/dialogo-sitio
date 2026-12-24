@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:05:00.736Z",
+ "updated": "2026-12-24T16:41:09.068Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
@@ -156,31 +156,6 @@
    "missing": 0
   },
   {
-   "id": "1644242829015259_1768276058642268",
-   "created": "2026-12-23T18:23:55.000Z",
-   "permalink": "https://www.facebook.com/1714360934033781/posts/1768276058642268",
-   "type": "video",
-   "title": "Publicación del 23 de diciembre de 2026",
-   "kicker": "",
-   "body": "",
-   "message": "",
-   "video_url": "https://www.facebook.com/reel/1138321832348458/",
-   "link": null,
-   "slug": "2026-12-23-publicacion-del-23-de-diciembre-de-2026-642268",
-   "images": [
-    {
-     "file": "media/2026/12/1644242829015259_1768276058642268-0.jpg",
-     "thumb": "media/2026/12/1644242829015259_1768276058642268-0-sm.webp",
-     "w": 405,
-     "h": 720
-    }
-   ],
-   "hash": "2d1f18b24a7c0a8a",
-   "media_key": "dc2c65b5511a",
-   "stats": null,
-   "missing": 2
-  },
-  {
    "id": "1644242829015259_1768276021975605",
    "created": "2026-12-23T18:23:52.000Z",
    "permalink": "https://www.facebook.com/1714360934033781/posts/1768276021975605",
@@ -226,28 +201,6 @@
    "media_key": "7cbf08df2abb",
    "stats": null,
    "missing": 0
-  },
-  {
-   "id": "1644242829015259_1768040441999163",
-   "created": "2026-12-23T14:22:33.000Z",
-   "permalink": "https://www.facebook.com/1714360934033781/posts/1768040441999163",
-   "type": "link",
-   "title": "This content isn't available right now",
-   "kicker": "",
-   "body": "",
-   "message": "",
-   "video_url": null,
-   "link": {
-    "title": "This content isn't available right now",
-    "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
-    "domain": ""
-   },
-   "slug": "2026-12-23-this-content-isn-t-available-right-now-999163",
-   "images": [],
-   "hash": "9f93e1715a8b61fe",
-   "media_key": "7cbf08df2abb",
-   "stats": null,
-   "missing": 2
   },
   {
    "id": "1644242829015259_1767890905347450",
