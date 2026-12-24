@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:04:04.941Z",
+ "updated": "2026-12-24T09:05:00.736Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
@@ -178,7 +178,7 @@
    "hash": "2d1f18b24a7c0a8a",
    "media_key": "dc2c65b5511a",
    "stats": null,
-   "missing": 1
+   "missing": 2
   },
   {
    "id": "1644242829015259_1768276021975605",
@@ -247,7 +247,7 @@
    "hash": "9f93e1715a8b61fe",
    "media_key": "7cbf08df2abb",
    "stats": null,
-   "missing": 1
+   "missing": 2
   },
   {
    "id": "1644242829015259_1767890905347450",
