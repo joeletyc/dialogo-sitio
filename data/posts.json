@@ -1,10 +1,125 @@
 {
- "updated": "2026-12-25T01:59:23.756Z",
+ "updated": "2026-12-25T08:40:30.331Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1769851121818095",
+   "created": "2026-12-25T03:27:28.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1769851121818095",
+   "type": "photo",
+   "title": "Publicación del 24 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-24-publicacion-del-24-de-diciembre-de-2026-818095",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1769851121818095-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1769851121818095-0-sm.webp",
+     "w": 1199,
+     "h": 1312
+    }
+   ],
+   "hash": "c47a20e228a895d6",
+   "media_key": "68afbd307098",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1769849618484912",
+   "created": "2026-12-25T03:25:21.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1769849618484912",
+   "type": "album",
+   "title": "Publicación del 24 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-24-publicacion-del-24-de-diciembre-de-2026-484912",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1769849618484912-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1769849618484912-0-sm.webp",
+     "w": 1080,
+     "h": 1512
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1769849618484912-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1769849618484912-1-sm.webp",
+     "w": 1080,
+     "h": 1376
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1769849618484912-2.jpg",
+     "thumb": "media/2026/12/1644242829015259_1769849618484912-2-sm.webp",
+     "w": 1058,
+     "h": 1600
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1769849618484912-3.jpg",
+     "thumb": "media/2026/12/1644242829015259_1769849618484912-3-sm.webp",
+     "w": 960,
+     "h": 1600
+    }
+   ],
+   "hash": "7eff2422e3ace7f7",
+   "media_key": "54c0323288ff",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1769778168492057",
+   "created": "2026-12-25T02:08:27.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1769778168492057",
+   "type": "video",
+   "title": "Publicación del 24 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": "https://www.facebook.com/reel/1736153721582830/",
+   "link": null,
+   "slug": "2026-12-24-publicacion-del-24-de-diciembre-de-2026-492057",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1769778168492057-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1769778168492057-0-sm.webp",
+     "w": 720,
+     "h": 405
+    }
+   ],
+   "hash": "2d1f18b24a7c0a8a",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1769774278492446",
+   "created": "2026-12-25T02:03:24.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1769774278492446",
+   "type": "link",
+   "title": "FELIZ NAVIDAD Y AÑO NUEVO LES DESEA EL DIPUTADO FEDERAL LIC.",
+   "kicker": "",
+   "body": "JOSÉ LUIS CRUZ LUCATERO.",
+   "message": "FELIZ NAVIDAD Y AÑO NUEVO LES DESEA EL DIPUTADO FEDERAL LIC.\nJOSÉ LUIS CRUZ LUCATERO.",
+   "video_url": null,
+   "link": {
+    "title": "This content isn't available right now",
+    "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+    "domain": ""
+   },
+   "slug": "2026-12-24-feliz-navidad-y-ano-nuevo-les-desea-el-diputado-492446",
+   "images": [],
+   "hash": "acd0118acc68f675",
+   "media_key": "7cbf08df2abb",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1769684861834721",
    "created": "2026-12-25T00:13:00.000Z",
@@ -59,7 +174,7 @@
    "hash": "2d1f18b24a7c0a8a",
    "media_key": "dc2c65b5511a",
    "stats": null,
-   "missing": 1
+   "missing": 2
   },
   {
    "id": "1644242829015259_1769555998514274",
