@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:40:30.331Z",
+ "updated": "2026-12-25T16:06:40.068Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
@@ -150,31 +150,6 @@
    "media_key": "008845860a04",
    "stats": null,
    "missing": 0
-  },
-  {
-   "id": "1644242829015259_1769582051845002",
-   "created": "2026-12-24T21:38:13.000Z",
-   "permalink": "https://www.facebook.com/1714360934033781/posts/1769582051845002",
-   "type": "video",
-   "title": "Publicación del 24 de diciembre de 2026",
-   "kicker": "",
-   "body": "",
-   "message": "",
-   "video_url": "https://www.facebook.com/reel/30018285997807319/",
-   "link": null,
-   "slug": "2026-12-24-publicacion-del-24-de-diciembre-de-2026-845002",
-   "images": [
-    {
-     "file": "media/2026/12/1644242829015259_1769582051845002-0.jpg",
-     "thumb": "media/2026/12/1644242829015259_1769582051845002-0-sm.webp",
-     "w": 405,
-     "h": 720
-    }
-   ],
-   "hash": "2d1f18b24a7c0a8a",
-   "media_key": "dc2c65b5511a",
-   "stats": null,
-   "missing": 2
   },
   {
    "id": "1644242829015259_1769555998514274",
