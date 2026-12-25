@@ -1,10 +1,41 @@
 {
- "updated": "2026-12-24T21:45:07.536Z",
+ "updated": "2026-12-25T01:59:23.756Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1769684861834721",
+   "created": "2026-12-25T00:13:00.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1769684861834721",
+   "type": "album",
+   "title": "Apatzingán reconoce años de servicio con la jubilación de ocho trabajadores municipales.",
+   "kicker": "",
+   "body": "Apatzingán, Michoacán, 24 de diciembre de 2026.\n\nEl Cabildo de Apatzingán aprobó la jubilación y pensión de ocho trabajadoras y trabajadores agremiados al Sindicato Único de Empleados al Servicio del Municipio de Apatzingán “José Ma. Morelos y Pavón” (SUESMA), en reconocimiento a sus años de servicio.\n\nAnte esta resolución, el secretario general del sindicato, Oscar Francisco González Magaña, expresó su agradecimiento a la presidenta municipal, Fanny Arreola Pichardo, y a las y los integrantes del Ayuntamiento por su disposición y voto favorable, destacando que este logro representa justicia y certeza para las personas beneficiadas y sus familias.\n\nEl SUESMA reiteró su compromiso de mantener el diálogo y el trabajo en unidad con el Gobierno Municipal, en favor de los derechos y el bienestar de la base trabajadora.",
+   "message": "Apatzingán reconoce años de servicio con la jubilación de ocho trabajadores municipales.\n\nApatzingán, Michoacán, 24 de diciembre de 2026.\n\nEl Cabildo de Apatzingán aprobó la jubilación y pensión de ocho trabajadoras y trabajadores agremiados al Sindicato Único de Empleados al Servicio del Municipio de Apatzingán “José Ma. Morelos y Pavón” (SUESMA), en reconocimiento a sus años de servicio.\n\nAnte esta resolución, el secretario general del sindicato, Oscar Francisco González Magaña, expresó su agradecimiento a la presidenta municipal, Fanny Arreola Pichardo, y a las y los integrantes del Ayuntamiento por su disposición y voto favorable, destacando que este logro representa justicia y certeza para las personas beneficiadas y sus familias.\n\nEl SUESMA reiteró su compromiso de mantener el diálogo y el trabajo en unidad con el Gobierno Municipal, en favor de los derechos y el bienestar de la base trabajadora.",
+   "video_url": null,
+   "link": null,
+   "slug": "2026-12-24-apatzingan-reconoce-anos-de-servicio-con-la-jubilacion-de-834721",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1769684861834721-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1769684861834721-0-sm.webp",
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "media/2026/12/1644242829015259_1769684861834721-1.jpg",
+     "thumb": "media/2026/12/1644242829015259_1769684861834721-1-sm.webp",
+     "w": 1200,
+     "h": 801
+    }
+   ],
+   "hash": "e6afe36a82a63a0e",
+   "media_key": "008845860a04",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1769582051845002",
    "created": "2026-12-24T21:38:13.000Z",
@@ -28,7 +59,7 @@
    "hash": "2d1f18b24a7c0a8a",
    "media_key": "dc2c65b5511a",
    "stats": null,
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "1644242829015259_1769555998514274",
