@@ -1,10 +1,65 @@
 {
- "updated": "2026-12-29T16:55:26.846Z",
+ "updated": "2026-12-29T22:31:41.279Z",
  "page": {
   "id": "1644242829015259",
   "name": "Diálogo"
  },
  "posts": [
+  {
+   "id": "1644242829015259_1775202157949658",
+   "created": "2026-12-29T18:10:46.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1775202157949658",
+   "type": "link",
+   "title": "José Luis Cruz Lucatero será coordinador de Morena en Apatzingán rumbo a 2027",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": null,
+   "link": {
+    "url": "https://heraldodemexico.com.mx/elecciones/2026/12/29/jose-luis-cruz-lucatero-sera-coordinador-de-morena-en-apatzingan-rumbo-a-2027-2940416.html?utm_id=97757_v0_s00_e0_tv2",
+    "title": "José Luis Cruz Lucatero será coordinador de Morena en Apatzingán rumbo a 2027",
+    "description": "“Recibo este nombramiento con gratitud, humildad y un profundo sentido de responsabilidad”, expresó el aspirante en sus redes sociales.",
+    "domain": "heraldodemexico.com.mx"
+   },
+   "slug": "2026-12-29-jose-luis-cruz-lucatero-sera-coordinador-de-morena-en-949658",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1775202157949658-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1775202157949658-0-sm.webp",
+     "w": 630,
+     "h": 630
+    }
+   ],
+   "hash": "694f1c5a4d76bc84",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
+  {
+   "id": "1644242829015259_1775183647951509",
+   "created": "2026-12-29T17:50:10.000Z",
+   "permalink": "https://www.facebook.com/1714360934033781/posts/1775183647951509",
+   "type": "video",
+   "title": "Publicación del 29 de diciembre de 2026",
+   "kicker": "",
+   "body": "",
+   "message": "",
+   "video_url": "https://www.facebook.com/reel/1496613015303094/",
+   "link": null,
+   "slug": "2026-12-29-publicacion-del-29-de-diciembre-de-2026-951509",
+   "images": [
+    {
+     "file": "media/2026/12/1644242829015259_1775183647951509-0.jpg",
+     "thumb": "media/2026/12/1644242829015259_1775183647951509-0-sm.webp",
+     "w": 720,
+     "h": 405
+    }
+   ],
+   "hash": "2d1f18b24a7c0a8a",
+   "media_key": "dc2c65b5511a",
+   "stats": null,
+   "missing": 0
+  },
   {
    "id": "1644242829015259_1775059377963936",
    "created": "2026-12-29T15:41:32.000Z",
@@ -38292,44 +38347,44 @@
     {
      "file": "media/2026/08/1644242829015259_1635533831916492-0.jpg",
      "thumb": "media/2026/08/1644242829015259_1635533831916492-0-sm.webp",
-     "w": 1080,
-     "h": 720
+     "w": 720,
+     "h": 480
     },
     {
      "file": "media/2026/08/1644242829015259_1635533831916492-1.jpg",
      "thumb": "media/2026/08/1644242829015259_1635533831916492-1-sm.webp",
-     "w": 1080,
-     "h": 720
+     "w": 720,
+     "h": 480
     },
     {
      "file": "media/2026/08/1644242829015259_1635533831916492-2.jpg",
      "thumb": "media/2026/08/1644242829015259_1635533831916492-2-sm.webp",
-     "w": 1080,
-     "h": 720
+     "w": 720,
+     "h": 480
     },
     {
      "file": "media/2026/08/1644242829015259_1635533831916492-3.jpg",
      "thumb": "media/2026/08/1644242829015259_1635533831916492-3-sm.webp",
-     "w": 1080,
-     "h": 720
+     "w": 720,
+     "h": 480
     },
     {
      "file": "media/2026/08/1644242829015259_1635533831916492-4.jpg",
      "thumb": "media/2026/08/1644242829015259_1635533831916492-4-sm.webp",
-     "w": 1080,
-     "h": 720
+     "w": 720,
+     "h": 480
     },
     {
      "file": "media/2026/08/1644242829015259_1635533831916492-5.jpg",
      "thumb": "media/2026/08/1644242829015259_1635533831916492-5-sm.webp",
-     "w": 1080,
-     "h": 720
+     "w": 720,
+     "h": 480
     },
     {
      "file": "media/2026/08/1644242829015259_1635533831916492-6.jpg",
      "thumb": "media/2026/08/1644242829015259_1635533831916492-6-sm.webp",
-     "w": 1080,
-     "h": 720
+     "w": 720,
+     "h": 480
     }
    ],
    "hash": "de942ea19815b6ef",
@@ -38339,7 +38394,8 @@
     "comments": 2,
     "shares": 1
    },
-   "missing": 0
+   "missing": 0,
+   "compacted": 1
   },
   {
    "id": "1644242829015259_1635318535271355",
@@ -38368,7 +38424,8 @@
     "comments": 1,
     "shares": 0
    },
-   "missing": 0
+   "missing": 0,
+   "compacted": 1
   },
   {
    "id": "1644242829015259_1635317161938159",
